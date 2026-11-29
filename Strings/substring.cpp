@@ -16,5 +16,5 @@ int main(){
     string str= to_string(x);
     cout<<str.length();
 
-
+    
 }
